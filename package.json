@@ -1,0 +1,54 @@
+{
+  "name": "dsh-workspace-panes",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Turns each workspace's session list into its own scrollable pane with a draggable divider between panes, so fewer than all sessions are never hidden behind repeated Show more clicks.",
+  "license": "MIT",
+  "author": "Stontar",
+  "homepage": "https://github.com/Stontar/dsh-workspace-panes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stontar/dsh-workspace-panes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Stontar/dsh-workspace-panes/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "workspace",
+    "session-list",
+    "scroll",
+    "resizable"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
