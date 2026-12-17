@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace panes",
+    "description": "Each workspace's session list becomes its own scrollable pane with a draggable divider between panes, replacing repeated Show more clicks.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
